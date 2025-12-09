@@ -1,0 +1,150 @@
+.navbar {
+  width: 100%;
+  background: var(--pale-cream);
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.nav-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  position: relative;
+}
+
+.nav-logo {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo-img {
+  height: 50px;
+  width: auto;
+  object-fit: contain;
+}
+
+.nav-utilities {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin-left: auto;
+}
+
+.utility-item {
+  position: relative;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.utility-item:hover {
+  opacity: 0.7;
+}
+
+.icon {
+  width: 24px;
+  height: 24px;
+  color: var(--dark-green);
+  stroke: currentColor;
+}
+
+.icon-badge {
+  width: 16px;
+  height: 16px;
+  color: #fbbf24;
+  position: absolute;
+  top: -4px;
+  right: -4px;
+}
+
+.badge {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  background: var(--deep-forest-green);
+  color: var(--pale-cream);
+  border-radius: 50%;
+  width: 18px;
+  height: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1;
+}
+
+.nav-bottom {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 32px;
+  padding: 16px 40px;
+  border-top: 1px solid var(--light-olive-green);
+}
+
+.nav-link {
+  text-decoration: none;
+  color: var(--dark-green);
+  font-size: 14px;
+  font-weight: 400;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  transition: color 0.2s;
+  white-space: nowrap;
+}
+
+.nav-link:hover {
+  color: var(--olive-green);
+}
+
+/* Responsive design */
+@media (max-width: 1024px) {
+  .nav-bottom {
+    gap: 24px;
+    flex-wrap: wrap;
+  }
+  
+  .nav-link {
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 768px) {
+  .nav-top {
+    padding: 16px 20px;
+  }
+  
+  .nav-logo {
+    position: static;
+    transform: none;
+    margin: 0 auto;
+  }
+  
+  .nav-utilities {
+    gap: 16px;
+  }
+  
+  .icon {
+    width: 20px;
+    height: 20px;
+  }
+  
+  .nav-bottom {
+    gap: 16px;
+    padding: 12px 20px;
+    flex-wrap: wrap;
+  }
+  
+  .nav-link {
+    font-size: 11px;
+  }
+}
+

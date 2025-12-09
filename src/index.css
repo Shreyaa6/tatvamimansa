@@ -1,0 +1,85 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  /* Color Theme */
+  --dark-green: #283025;
+  --deep-forest-green: #3D533D;
+  --olive-green: #5C7B53;
+  --light-olive-green: #86A374;
+  --pale-cream: #F3F7CE;
+
+  color-scheme: light;
+  color: var(--dark-green);
+  background-color: var(--pale-cream);
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  font-weight: 500;
+  color: var(--olive-green);
+  text-decoration: inherit;
+}
+a:hover {
+  color: var(--deep-forest-green);
+}
+
+html {
+  overflow-x: hidden;
+  max-width: 100%;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: var(--pale-cream);
+  color: var(--dark-green);
+  overflow-x: hidden;
+  max-width: 100%;
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+}
+
+button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: var(--deep-forest-green);
+  color: var(--pale-cream);
+  cursor: pointer;
+  transition: all 0.25s;
+}
+button:hover {
+  background-color: var(--olive-green);
+  border-color: var(--light-olive-green);
+}
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color: var(--dark-green);
+    background-color: var(--pale-cream);
+  }
+  a:hover {
+    color: var(--deep-forest-green);
+  }
+  button {
+    background-color: var(--deep-forest-green);
+    color: var(--pale-cream);
+  }
+}

@@ -1,0 +1,246 @@
+.product-showcase-section {
+  width: 100%;
+  padding: 80px 40px;
+  background-color: var(--pale-cream);
+}
+
+.product-showcase-container {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.showcase-header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 50px;
+}
+
+.showcase-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: var(--dark-green);
+  margin: 0;
+  text-align: center;
+}
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+}
+
+.product-card {
+  position: relative;
+  background-color: #ffffff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(40, 48, 37, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border: 1px solid var(--light-olive-green);
+}
+
+.product-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+}
+
+.discount-badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background-color: #e91e63;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  z-index: 2;
+}
+
+.product-image-container {
+  position: relative;
+  width: 100%;
+  height: 400px;
+  overflow: hidden;
+  background-color: #f0f0f0;
+}
+
+.product-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.product-card:hover .product-image {
+  transform: scale(1.05);
+}
+
+.product-actions {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.product-card:hover .product-actions {
+  opacity: 1;
+}
+
+.action-btn {
+  background-color: white;
+  border: none;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.action-btn:hover {
+  background-color: var(--deep-forest-green);
+  color: var(--pale-cream);
+  transform: scale(1.1);
+}
+
+.action-btn svg {
+  width: 20px;
+  height: 20px;
+}
+
+.product-rating {
+  display: flex;
+  gap: 4px;
+  padding: 16px 16px 8px 16px;
+}
+
+.star-icon {
+  width: 18px;
+  height: 18px;
+  color: var(--olive-green);
+}
+
+.product-name {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: var(--dark-green);
+  margin: 0 0 12px 0;
+  padding: 0 16px;
+  line-height: 1.4;
+}
+
+.product-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 16px 20px 16px;
+}
+
+.product-price {
+  font-size: 1rem;
+  color: var(--dark-green);
+  font-weight: 500;
+}
+
+.add-to-cart-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: opacity 0.3s ease;
+  border-radius: 4px;
+}
+
+.add-to-cart-btn:hover {
+  opacity: 0.7;
+  background-color: #f0f0f0;
+}
+
+.cart-icon {
+  width: 22px;
+  height: 22px;
+  stroke: var(--dark-green);
+}
+
+@media (max-width: 1024px) {
+  .products-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+  }
+  
+  .product-image-container {
+    height: 350px;
+  }
+}
+
+@media (max-width: 768px) {
+  .product-showcase-section {
+    padding: 60px 20px;
+  }
+  
+  .showcase-title {
+    font-size: 2rem;
+  }
+  
+  .products-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+  }
+  
+  .product-image-container {
+    height: 300px;
+  }
+}
+
+@media (max-width: 480px) {
+  .products-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.banner-container {
+  width: 100%;
+  margin-top: 60px;
+  overflow: hidden;
+  border-radius: 8px;
+  height: 500px;
+}
+
+.banner-image {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+  transform: scale(1.1);
+}
+
+.banner-container:hover .banner-image {
+  transform: scale(1);
+}
+
+@media (max-width: 768px) {
+  .banner-container {
+    margin-top: 40px;
+    height: 350px;
+  }
+}
+
+@media (max-width: 480px) {
+  .banner-container {
+    height: 250px;
+  }
+}
+
